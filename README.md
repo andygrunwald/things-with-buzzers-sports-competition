@@ -42,3 +42,18 @@ This frontend should be used in combination with [things with buzzers: websocket
 3. Start the `twb-websocket` binary
 4. Open a browser and visit http://192.168.4.1/static/twb-sports-competition/index.html
 5. Enjoy!
+
+## License
+
+The code in this repository is licensed under the [Apache License 2.0](LICENSE).
+
+These files come from others and are **not** covered by it:
+
+| File | Source | Terms |
+|---|---|---|
+| `audio/cheering.mp3` | [SoundBible: Cheering 3](http://soundbible.com/478-Cheering-3.html) | Personal use only |
+| `js/jquery.stopwatch.js` | Based on [this Stack Overflow answer](https://stackoverflow.com/a/10065370) by David Hellsing | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `js/jquery-*.min.js` | [jQuery](https://jquery.com/) | [MIT](https://jquery.com/license/) |
+| `img/logo.png` | Logo of the iFunc gym | All rights with its owner |
+
+If you reuse this project, replace the sound and the logo with your own.
