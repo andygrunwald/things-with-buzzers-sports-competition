@@ -1,5 +1,9 @@
 # things with buzzers: sports competition
 
+> **Project status:** This frontend was built for a single event in 2019 and is not developed further.
+> If you want to reuse it, please fork the repository.
+> This may change in the future.
+
 A sports competition frontend for _things with buzzers_.
 
 > For more context, we recommend reading [things with buzzers: building them](https://andygrunwald.com/blog/things-with-buzzers-building-them/) and [things with buzzers: a sports competition](https://andygrunwald.com/blog/things-with-buzzers-a-sports-competition/).
