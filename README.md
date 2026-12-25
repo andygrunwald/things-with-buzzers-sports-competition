@@ -2,13 +2,13 @@
 
 A sports competition frontend for _things with buzzers_.
 
-> For more context, we recommend reading [things with buzzers: building them](https://andygrunwald.com/blog/things-with-buzzers-building-them/) and [things with buzzers: a sports competition](https://andygrunwald.com/blog/things-with-buzzers-a-sports-competition/).
+> For more context, we recommend reading [things with buzzers: building them](https://andygrunwald.com/blog/things-with-buzzers-building-your-own-game-show-buzzers/) and [things with buzzers: a sports competition](https://andygrunwald.com/blog/things-with-buzzers-a-sports-competition/).
 
 <p align="center">
   <img src="images/scoreboard.png" title="The scoreboard" alt="The scoreboard">
 </p>
 
-Used in a local functional fitness gym ([iFunc](https://www.ifunc.de/)) for a [Hyrox](https://hyrox.com/) pre-event.
+Used in a local functional fitness gym (iFunc) for a [Hyrox](https://hyrox.com/) pre-event.
 
 <p align="center">
   <img src="images/buzzer-setup-frontends.png" title="The finished product: Four buzzers, a Raspberry Pi incl. hat" alt="The finished product: Four buzzers, a Raspberry Pi incl. hat">
