@@ -91,7 +91,7 @@ function connectToWebSocket(websocketURL, audioURL) {
     ws.onclose = function(){
         console.log("WebSocket: Close ... Try to reconnect");
         // Try to reconnect in 5 seconds
-        setTimeout(function(){connectToWebSocket(websocketURL)}, 5000);
+        setTimeout(function(){connectToWebSocket(websocketURL, audioURL)}, 5000);
     }
 
     // When a new message from the WebSocket server comes in ...
